@@ -92,7 +92,7 @@ class DateFieldWidget extends StatelessWidget {
           Text(
             'Date',
             style: textTheme.labelLarge?.copyWith(
-              color: colorScheme.onBackground.withOpacity(0.4),
+              color: colorScheme.onSurface.withOpacity(0.4),
               height: 1,
               fontWeight: FontWeight.w400,
             ),
@@ -167,7 +167,7 @@ class CategoryChoicesWidget extends StatelessWidget {
         Text(
           'Select Category',
           style: textTheme.labelLarge?.copyWith(
-            color: colorScheme.onBackground.withOpacity(0.4),
+            color: colorScheme.onSurface.withOpacity(0.4),
             height: 1,
             fontWeight: FontWeight.w400,
           ),

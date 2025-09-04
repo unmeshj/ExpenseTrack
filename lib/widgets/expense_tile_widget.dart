@@ -41,7 +41,7 @@ class ExpenseTileWidget extends StatelessWidget {
         subtitle: Text(
           formattedDate,
           style: textTheme.bodySmall?.copyWith(
-            color: colorScheme.onBackground.withOpacity(0.5),
+            color: colorScheme.onSurface.withOpacity(0.5),
           ),
         ),
         trailing: Text('-$price', style: textTheme.titleLarge),
